@@ -41,7 +41,7 @@ public class Conditions {
         boolean notBlocked = !blocked;                    // invert boolean condition
 
 
-        
+
 
         // Ternary operator (use only for short, readable expressions)
         String badge = (stock > 0) ? "Available" : "Empty";
