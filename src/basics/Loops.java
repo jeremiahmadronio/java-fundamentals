@@ -7,7 +7,7 @@ import java.util.List;
 public class Loops {
 
     public static void main(String[] args) {
-        
+
 
         // while loop: checks the condition first, then runs.
         // Counts from 0 to 10.
